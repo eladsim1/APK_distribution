@@ -72,6 +72,20 @@
 | **SHA-256** | `a3c6abbceb0c2d1609a4f010bfc5e062e669b3a45a199386f14742b2b91ff46b` |
 <!-- seder-limud:end -->
 
+<!-- shomer-einayim:start - written by hand from the private shomer-einayim repository -->
+### שומר עיניים - סינון תכנים לא צנועים
+
+תוסף ל-Chrome ול-Edge במחשב Windows: חוסם תמונות וסרטונים לא צנועים, אתרים למבוגרים, פרסומות ומילים לא נקיות. הבדיקה נעשית במחשב עצמו, וההגדרות נעולות בסיסמה.
+
+| | |
+|---|---|
+| **גרסה** | 0.8.2 |
+| **הורדה** | [ShomerEinayim-0.8.2.zip](https://github.com/eladsim1/APK_distribution/releases/download/shomer-v0.8.2/ShomerEinayim-0.8.2.zip) |
+| **גודל** | 75.8 MB (79513349 bytes) |
+| **SHA-256** | `ce7a59093d18dfaadf0396e57f664522fe7d59e09978436e904caed0079d5f3e` |
+| **התקנה** | מחלצים את כל קובץ ה-ZIP ומריצים את `install.cmd`. מגרסה 0.8.2 העדכונים הם בלחיצה בדף ההגדרות של התוסף. |
+<!-- shomer-einayim:end -->
+
 [כל הגרסאות](https://github.com/eladsim1/APK_distribution/releases) — גרסאות
 קודמות נשארות זמינות להורדה.
 
