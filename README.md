@@ -66,10 +66,10 @@
 
 | | |
 |---|---|
-| **גרסה** | 1.1 |
-| **הורדה** | [seder-limud-1.1.html](https://github.com/eladsim1/APK_distribution/releases/download/seder-limud-v1.1/seder-limud-1.1.html) |
-| **גודל** | 1.2 MB (1,309,829 bytes) |
-| **SHA-256** | `a3c6abbceb0c2d1609a4f010bfc5e062e669b3a45a199386f14742b2b91ff46b` |
+| **גרסה** | 1.2 |
+| **הורדה** | [seder-limud-1.2.html](https://github.com/eladsim1/APK_distribution/releases/download/seder-limud-v1.2/seder-limud-1.2.html) |
+| **גודל** | 1.2 MB (1,309,143 bytes) |
+| **SHA-256** | `12515933377557f1696c09c1bfd3fb6822c9fffc4d68418f66eae7ce6fe23cad` |
 <!-- seder-limud:end -->
 
 <!-- shomer-einayim:start - written by hand from the private shomer-einayim repository -->
