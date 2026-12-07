@@ -79,10 +79,10 @@
 
 | | |
 |---|---|
-| **גרסה** | 0.8.11 |
-| **הורדה** | [ShomerEinayim-0.8.11.zip](https://github.com/eladsim1/APK_distribution/releases/download/shomer-v0.8.11/ShomerEinayim-0.8.11.zip) |
-| **גודל** | 76.1 MB (79808033 bytes) |
-| **SHA-256** | `66c69abf46dd52782bd985680df6a71d12c546f913fbbb2aa28fe61aa26adc69` |
+| **גרסה** | 0.8.12 |
+| **הורדה** | [ShomerEinayim-0.8.12.zip](https://github.com/eladsim1/APK_distribution/releases/download/shomer-v0.8.12/ShomerEinayim-0.8.12.zip) |
+| **גודל** | 76.1 MB (79808526 bytes) |
+| **SHA-256** | `e019db493fa7b9a7b8f09f113dd07ea229567030acd828adda72d8a34c25a200` |
 | **התקנה** | מחלצים את כל קובץ ה-ZIP ומריצים את `install.cmd`. מגרסה 0.8.2 העדכונים הם בלחיצה בדף ההגדרות של התוסף. |
 <!-- shomer-einayim:end -->
 
