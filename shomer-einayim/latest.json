@@ -1,7 +1,7 @@
 {
-  "version": "0.8.14",
-  "url": "https://github.com/eladsim1/APK_distribution/releases/download/shomer-v0.8.14/ShomerEinayim-0.8.14.zip",
-  "sha256": "d9693b9a3659ebf49491f52eb7311ad65d1bcf36bc8423dac49bb125a4d831a5",
-  "size": 79827500,
-  "page": "https://github.com/eladsim1/APK_distribution/releases/tag/shomer-v0.8.14"
+  "version": "0.8.16",
+  "url": "https://github.com/eladsim1/APK_distribution/releases/download/shomer-v0.8.16/ShomerEinayim-0.8.16.zip",
+  "sha256": "8b12ad39fa0c17513b8aeab35980a4eb4c9ed072d12f34e92a18e7acd0507f58",
+  "size": 79831274,
+  "page": "https://github.com/eladsim1/APK_distribution/releases/tag/shomer-v0.8.16"
 }
