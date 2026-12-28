@@ -1,18 +1,18 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.8.1",
-    "notes":  "סרטון לסטטוס מתחלק תמיד למספר החלקים הקטן ביותר. כשחיתוך מהיר היה מוסיף חלק, הסרטון מקודד מחדש לחלקים שווים (איטי יותר, עם אחוזים).",
+    "versionCode":  14,
+    "versionName":  "1.8.2",
+    "notes":  "אחרי שסרטון ארוך מתחלק לסטטוס, קופצת מעל ווטסאפ התראה ששולחת לצ\u0027אטים את הסרטון המלא, בלי חלוקה. ברשימה הראשונה מסמנים רק את הסטטוס.",
     "files":  {
                   "arm64-v8a":  {
-                                    "name":  "video-downloader-arm64-1.8.1.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.1/video-downloader-arm64-1.8.1.apk",
-                                    "sha256":  "2ef8438ec4f4321bdc9e2da516e4da039046e240ce9f500e8e79d9c24a6413c5"
+                                    "name":  "video-downloader-arm64-1.8.2.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.2/video-downloader-arm64-1.8.2.apk",
+                                    "sha256":  "ec321dfe330e91c058fcb9901ee5027051e52da593d6afa8e1339109f1e07027"
                                 },
                   "universal":  {
-                                    "name":  "video-downloader-1.8.1.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.1/video-downloader-1.8.1.apk",
-                                    "sha256":  "2b78375874385a1896f85af14f75d6c6ba594b470c85f41b429abfb106e4c1ac"
+                                    "name":  "video-downloader-1.8.2.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.2/video-downloader-1.8.2.apk",
+                                    "sha256":  "730e66e05de17d15ae57719febc1dfb927ba8d1d70e2f1501481422aa6d0ac32"
                                 }
               },
-    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/video-downloader-v1.8.1"
+    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/video-downloader-v1.8.2"
 }
