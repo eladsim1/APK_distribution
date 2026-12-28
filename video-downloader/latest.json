@@ -1,18 +1,18 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.8.2",
-    "notes":  "אחרי שסרטון ארוך מתחלק לסטטוס, קופצת מעל ווטסאפ התראה ששולחת לצ\u0027אטים את הסרטון המלא, בלי חלוקה. ברשימה הראשונה מסמנים רק את הסטטוס.",
+    "versionCode":  15,
+    "versionName":  "1.8.3",
+    "notes":  "מסך שליחה לווטסאפ: אחרי שסרטון מחולק לסטטוס נפתח מסך עם שני כפתורים - \"שליחה לסטטוס\" שולח את כל החלקים, ו\"שליחה לצ\u0027אטים\" שולח את הסרטון המלא, בלי חלוקה.\n\nהמסך נשאר פתוח עד \"סיום\", ואפשר לשלוח בכל סדר ושוב. ההתראה מחזירה אליו.\n\nתוקן: בגרסה 1.8.2 לחיצה על ההתראה החליפה את החלקים של הסטטוס בסרטון השלם, ואחרי השליחה לא הייתה דרך נוחה לשלוח גם לצ\u0027אטים.",
     "files":  {
                   "arm64-v8a":  {
-                                    "name":  "video-downloader-arm64-1.8.2.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.2/video-downloader-arm64-1.8.2.apk",
-                                    "sha256":  "ec321dfe330e91c058fcb9901ee5027051e52da593d6afa8e1339109f1e07027"
+                                    "name":  "video-downloader-arm64-1.8.3.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.3/video-downloader-arm64-1.8.3.apk",
+                                    "sha256":  "25ffda0a714a7b072197ae7f066b89dfc38726eaf4a239da87ba4e1af6e53851"
                                 },
                   "universal":  {
-                                    "name":  "video-downloader-1.8.2.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.2/video-downloader-1.8.2.apk",
-                                    "sha256":  "730e66e05de17d15ae57719febc1dfb927ba8d1d70e2f1501481422aa6d0ac32"
+                                    "name":  "video-downloader-1.8.3.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.3/video-downloader-1.8.3.apk",
+                                    "sha256":  "d91a94df7c49351a624bfeb9c49d4c28f781f93ac3fa2faf1b2e70d78e5b2f50"
                                 }
               },
-    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/video-downloader-v1.8.2"
+    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/video-downloader-v1.8.3"
 }
