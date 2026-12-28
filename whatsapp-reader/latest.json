@@ -1,0 +1,13 @@
+{
+    "versionCode":  2,
+    "versionName":  "1.1",
+    "notes":  "כפתור «בדיקת עדכונים» במסך הראשי: מוריד ומתקין גרסה חדשה (מי שיש לו 1.0 מתקין את 1.1 ידנית פעם אחת).",
+    "files":  {
+                  "universal":  {
+                                    "name":  "whatsapp-reader-1.1.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/whatsapp-reader-v1.1/whatsapp-reader-1.1.apk",
+                                    "sha256":  "54fdde039a8a739be421477da962d6bbae5ed6222da1479ae9718c74e11f5f6a"
+                                }
+              },
+    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/whatsapp-reader-v1.1"
+}
