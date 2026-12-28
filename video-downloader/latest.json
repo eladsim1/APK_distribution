@@ -1,18 +1,18 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.8.3",
-    "notes":  "מסך שליחה לווטסאפ: אחרי שסרטון מחולק לסטטוס נפתח מסך עם שני כפתורים - \"שליחה לסטטוס\" שולח את כל החלקים, ו\"שליחה לצ\u0027אטים\" שולח את הסרטון המלא, בלי חלוקה.\n\nהמסך נשאר פתוח עד \"סיום\", ואפשר לשלוח בכל סדר ושוב. ההתראה מחזירה אליו.\n\nתוקן: בגרסה 1.8.2 לחיצה על ההתראה החליפה את החלקים של הסטטוס בסרטון השלם, ואחרי השליחה לא הייתה דרך נוחה לשלוח גם לצ\u0027אטים.",
+    "versionCode":  16,
+    "versionName":  "1.8.4",
+    "notes":  "השליחה לסטטוס חזרה להיות ישירה: משתפים סרטון לאפליקציה, הוא מתחלק לפי אורך הסטטוס, וווטסאפ נפתח מיד עם כל החלקים. כל מי שמסמנים שם - הסטטוס או צ\u0027אטים - מקבל את הסרטון מחולק.\n\nמסך השליחה עם שני הכפתורים וההתראה שלו, מגרסה 1.8.3, הוסרו.",
     "files":  {
                   "arm64-v8a":  {
-                                    "name":  "video-downloader-arm64-1.8.3.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.3/video-downloader-arm64-1.8.3.apk",
-                                    "sha256":  "25ffda0a714a7b072197ae7f066b89dfc38726eaf4a239da87ba4e1af6e53851"
+                                    "name":  "video-downloader-arm64-1.8.4.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.4/video-downloader-arm64-1.8.4.apk",
+                                    "sha256":  "31c7c5ca93b87e65cad42c0051e95cc4643046e3ee8840868227cf10e76bb09a"
                                 },
                   "universal":  {
-                                    "name":  "video-downloader-1.8.3.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.3/video-downloader-1.8.3.apk",
-                                    "sha256":  "d91a94df7c49351a624bfeb9c49d4c28f781f93ac3fa2faf1b2e70d78e5b2f50"
+                                    "name":  "video-downloader-1.8.4.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.4/video-downloader-1.8.4.apk",
+                                    "sha256":  "461e5dc59eb64b17c37be94675bb4a0fdb8eb8c7d683d50e94abb354982cf5d3"
                                 }
               },
-    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/video-downloader-v1.8.3"
+    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/video-downloader-v1.8.4"
 }
