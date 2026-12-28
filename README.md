@@ -39,11 +39,11 @@
 
 | | |
 |---|---|
-| **גרסה** | 1.8.4 |
-| **הורדה** | [video-downloader-1.8.4.apk](https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.4/video-downloader-1.8.4.apk) |
-| **גודל** | 28.7 MB (30,146,344 bytes) |
-| **SHA-256** | `461e5dc59eb64b17c37be94675bb4a0fdb8eb8c7d683d50e94abb354982cf5d3` |
-| **64 ביט בלבד** | [video-downloader-arm64-1.8.4.apk](https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.4/video-downloader-arm64-1.8.4.apk) · 16.2 MB (16,968,800 bytes) · `31c7c5ca93b87e65cad42c0051e95cc4643046e3ee8840868227cf10e76bb09a` |
+| **גרסה** | 1.8.5 |
+| **הורדה** | [video-downloader-1.8.5.apk](https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.5/video-downloader-1.8.5.apk) |
+| **גודל** | 28.7 MB (30,146,204 bytes) |
+| **SHA-256** | `44ed3ee5b72af13d3e6523ab3348017f8b631de69d6adfecd757068d543fa726` |
+| **64 ביט בלבד** | [video-downloader-arm64-1.8.5.apk](https://github.com/eladsim1/APK_distribution/releases/download/video-downloader-v1.8.5/video-downloader-arm64-1.8.5.apk) · 16.2 MB (16,968,664 bytes) · `cbba41bbf674ccedf631148557db27c326a654175115ba8b388e895f2ef754d4` |
 <!-- video-downloader:end -->
 
 <!-- karaoke:start - written by publish.ps1 in the app's repository -->
