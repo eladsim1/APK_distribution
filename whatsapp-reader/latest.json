@@ -1,13 +1,13 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2",
-    "notes":  "מסך «הודעות אחרונות» עם «הקרא שוב», שיתוף והדבקת טקסט להקראה, וקריאת טקסט מתוך תמונה (OCR, עברית ואנגלית).",
+    "versionCode":  4,
+    "versionName":  "1.3",
+    "notes":  "כפתור «עצירה» הפך להשהיה: לחיצה נוספת («המשך») ממשיכה מאותה נקודה ולא מתחילת ההודעה. מתג בהגדרות מאפשר לחזור לעצירה מלאה.",
     "files":  {
                   "universal":  {
-                                    "name":  "whatsapp-reader-1.2.apk",
-                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/whatsapp-reader-v1.2/whatsapp-reader-1.2.apk",
-                                    "sha256":  "0f5ee489e8e39b0b7e9f291f46191254b7793b4c4318a3b1149dbb7eda82a9e4"
+                                    "name":  "whatsapp-reader-1.3.apk",
+                                    "url":  "https://github.com/eladsim1/APK_distribution/releases/download/whatsapp-reader-v1.3/whatsapp-reader-1.3.apk",
+                                    "sha256":  "cf009b99e66c3456227f16542c5c0fdcc569fa8ff34b2ad6741d61ffc6a5a158"
                                 }
               },
-    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/whatsapp-reader-v1.2"
+    "page":  "https://github.com/eladsim1/APK_distribution/releases/tag/whatsapp-reader-v1.3"
 }

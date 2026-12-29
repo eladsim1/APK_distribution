@@ -93,10 +93,10 @@
 
 | | |
 |---|---|
-| **גרסה** | 1.2 |
-| **הורדה** | [whatsapp-reader-1.2.apk](https://github.com/eladsim1/APK_distribution/releases/download/whatsapp-reader-v1.2/whatsapp-reader-1.2.apk) |
-| **גודל** | 18.6 MB (19,498,322 bytes) |
-| **SHA-256** | `0f5ee489e8e39b0b7e9f291f46191254b7793b4c4318a3b1149dbb7eda82a9e4` |
+| **גרסה** | 1.3 |
+| **הורדה** | [whatsapp-reader-1.3.apk](https://github.com/eladsim1/APK_distribution/releases/download/whatsapp-reader-v1.3/whatsapp-reader-1.3.apk) |
+| **גודל** | 18.6 MB (19,498,754 bytes) |
+| **SHA-256** | `cf009b99e66c3456227f16542c5c0fdcc569fa8ff34b2ad6741d61ffc6a5a158` |
 <!-- whatsapp-reader:end -->
 
 [כל הגרסאות](https://github.com/eladsim1/APK_distribution/releases) — גרסאות
